@@ -16,7 +16,7 @@ like:
 #onnx-tool version >=0.3.2
 python -m onnx_tool -m rm_iden -i raw.onnx -o removed.onnx
 ```
-After:  
+**After:**  
 ![image](https://user-images.githubusercontent.com/108169286/201097124-5a6df5bc-3a07-4a47-9abb-7e3418c4c3bf.png)
 ![image](https://user-images.githubusercontent.com/108169286/201097236-3ceb90c0-6821-4286-bf24-c014f2e180dd.png)  
 Now TensorRT can execute this onnx model.
